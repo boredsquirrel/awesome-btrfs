@@ -33,6 +33,13 @@ It requires `snapper` and offers a GUI for it.
 ### [butter-manager](https://github.com/egara/buttermanager)
 > Tool for managing snapshots, balancing filesystems and upgrading the system safetly.
 
+### [btrfs-ui](https://github.com/thornygravy/btrfs-ui)
+Web UI for managing BTRFS on headless servers, shipped as a lightweight Docker container.
+
+Covers space and device health, subvolumes and snapshots, snapper, scrub, balance, defrag and trim, scheduling snapshots/maintenance tasks, and support for webhook/MQTT (Home Assistant) notifications.
+
+![](https://raw.githubusercontent.com/thornygravy/btrfs-ui/HEAD/docs/screenshots/overview-light.png)
+
 ## Backups & Snapshots
 ### [btrbk](https://digint.ch/btrbk/)
 - [Code](https://github.com/digint/btrbk)
